@@ -1,0 +1,110 @@
+below are the results of running all models over raw data
+LogReg …
+AUC=0.8054 | time=1.7 min | best={'clf__C': 0.003593813663804626}
+
+DecisionTree …
+AUC=0.8741 | time=0.0 min | best={'clf__max_depth': 5}
+
+RandomForest …
+AUC=0.9304 | time=1.5 min | best={'clf__max_depth': None}
+
+GradientBoost …
+AUC=0.9326 | time=2.1 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+
+AdaBoost …
+AUC=0.9119 | time=1.2 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+
+ExtraTrees …
+AUC=0.9100 | time=1.5 min | best={'clf__max_depth': None}
+
+Bagging …
+AUC=0.9288 | time=4.0 min | best={'clf__n_estimators': 300, 'clf__max_samples': 0.6}
+
+KNN …
+AUC=0.8228 | time=0.3 min | best={'clf__weights': 'uniform', 'clf__n_neighbors': 25}
+
+XGBoost …
+AUC=0.9317 | time=0.2 min | best={'clf__n_estimators': 600, 'clf__max_depth': 4, 'clf__learning_rate': 0.05}
+
+LGB_gpu …
+[LightGBM] [Info] Number of positive: 4231, number of negative: 31937
+[LightGBM] [Info] This is the GPU trainer!!
+[LightGBM] [Info] Total Bins 1033
+[LightGBM] [Info] Number of data points in the train set: 36168, number of used features: 51
+[LightGBM] [Info] Using GPU Device: NVIDIA GeForce RTX 4060, Vendor: NVIDIA Corporation
+[LightGBM] [Info] Compiling OpenCL Kernel with 256 bins...
+[LightGBM] [Info] GPU programs have been built
+[LightGBM] [Info] Size of histogram bin entry: 8
+[LightGBM] [Info] 11 dense feature groups (0.41 MB) transferred to GPU in 0.001109 secs. 1 sparse feature groups
+[LightGBM] [Info] [binary:BoostFromScore]: pavg=0.116982 -> initscore=-2.021327
+[LightGBM] [Info] Start training from score -2.021327
+AUC=0.9313 | time=0.8 min | best={'clf__num_leaves': 63, 'clf__n_estimators': 300, 'clf__learning_rate': 0.05}
+
+Cat_gpu …
+AUC=0.9356 | time=128.4 min | best={'clf__learning_rate': 0.1, 'clf__iterations': 300, 'clf__depth': 6}
+
+TorchMLP …
+AUC=0.8800 | time=0.4 min | best={'clf__lr': 0.0005, 'clf__hidden': 64}
+
+Total runtime: 142.5 min
+
+first version of the preprocessing (i lost the data of completelly running the code for all models and coludn't train back due to computational expence)
+	Combo	AUC	TimeMin
+0	OHE_plain | Cat_gpu	0.935643	285.057402
+1	OHE_plain | GradientBoost	0.932571	3.108405
+2	OHE_plain | XGBoost	0.931677	0.357008
+3	OHE_plain | LGB_gpu	0.931322	1.075813
+4	OHE_plain | RandomForest	0.930441	2.156395
+5	OHE_plain | Bagging	0.928841	5.809263
+6	OHE_plain | AdaBoost	0.911933	1.725226
+7	OHE_plain | ExtraTrees	0.910048	2.208008
+8	OHE_plain | DecisionTree	0.874091	0.057491
+9	OHE_plain | KNN	0.822803	0.410783
+10	OHE_plain | LogReg	0.805389	1.895093
+
+next preprocessing - top 20
+Combo	AUC	TimeMin
+19	OHE_cap_Robust | RandomForest	0.930492	2.130814
+18	LE_cap | XGBoost	0.930784	0.319268
+17	LE_cap_Std | GradientBoost	0.931015	1.890416
+16	LE_cap_Robust | GradientBoost	0.931033	1.915114
+15	LE_cap_Robust | XGBoost	0.931051	0.318523
+14	LE_cap_Std | XGBoost	0.931051	0.315285
+13	LE_plain | XGBoost	0.931102	0.314637
+12	OHE_plain | LGB_gpu	0.931327	1.062116
+11	OHE_cap_Std | LGB_gpu	0.931540	1.033006
+10	OHE_cap | XGBoost	0.931653	0.337893
+9	OHE_plain | XGBoost	0.931677	0.337667
+8	OHE_cap_Std | XGBoost	0.931885	0.338657
+7	OHE_cap_Robust | XGBoost	0.931885	0.340995
+6	TargetEnc_cap_Robust | LGB_gpu	0.932070	1.103533
+5	OHE_cap_Robust | LGB_gpu	0.932174	1.093043
+4	OHE_cap | LGB_gpu	0.932458	1.064068
+3	OHE_plain | GradientBoost	0.932571	2.979446
+2	OHE_cap | GradientBoost	0.932781	2.932577
+1	OHE_cap_Robust | GradientBoost	0.933628	2.916898
+0	OHE_cap_Std | GradientBoost	0.933641	3.181131
+
+next with over sampling
+	Combo	AUC	TimeMin
+19	LE_cap_Std | RandomForest	0.927040	3.038553
+18	LE_cap_Robust | RandomForest	0.927164	3.040364
+17	LE_cap | RandomForest	0.927290	3.054236
+16	OHE_cap_Robust | LGB_gpu	0.927475	1.100252
+15	LE_plain | RandomForest	0.927478	3.094035
+14	TargetEnc_cap_Robust | LGB_gpu	0.928388	1.057358
+13	TargetEnc_cap_Robust | GradientBoost	0.928753	2.224879
+12	OHE_cap_Std | RandomForest	0.929552	2.852777
+11	OHE_cap_Robust | RandomForest	0.929582	2.862446
+10	OHE_cap | RandomForest	0.930478	2.858282
+9	OHE_plain | RandomForest	0.930504	2.885031
+8	LE_cap | GradientBoost	0.930614	2.489826
+7	LE_cap_Std | GradientBoost	0.930745	2.461103
+6	LE_cap_Robust | GradientBoost	0.930791	2.461923
+5	TargetEnc_cap_Robust | RandomForest	0.930868	3.052719
+4	LE_plain | GradientBoost	0.931441	2.500941
+3	OHE_cap_Std | GradientBoost	0.931526	4.027364
+2	OHE_cap_Robust | GradientBoost	0.931528	4.052737
+1	OHE_cap | GradientBoost	0.931820	4.022591
+0	OHE_plain | GradientBoost	0.931836	4.119004
+

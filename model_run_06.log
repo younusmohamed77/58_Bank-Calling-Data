@@ -1,0 +1,301 @@
+2025-06-05 23:24:16,000 | INFO | Train (36168, 16)  |  Test (9043, 16)
+2025-06-05 23:24:17,158 | INFO | 
+--> OHE_plain | LogReg
+2025-06-05 23:26:48,270 | INFO | AUC=0.8044 | 2.52 min | best={'clf__C': 0.046415888336127795}
+2025-06-05 23:26:48,270 | INFO | 
+--> OHE_plain | DecisionTree
+2025-06-05 23:26:53,241 | INFO | AUC=0.6861 | 0.08 min | best={'clf__max_depth': None}
+2025-06-05 23:26:53,241 | INFO | 
+--> OHE_plain | RandomForest
+2025-06-05 23:29:46,343 | INFO | AUC=0.9305 | 2.89 min | best={'clf__max_depth': None}
+2025-06-05 23:29:46,343 | INFO | 
+--> OHE_plain | GradientBoost
+2025-06-05 23:33:53,484 | INFO | AUC=0.9318 | 4.12 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-05 23:33:53,484 | INFO | 
+--> OHE_plain | AdaBoost
+2025-06-05 23:36:07,956 | INFO | AUC=0.9115 | 2.24 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-05 23:36:07,956 | INFO | 
+--> OHE_plain | ExtraTrees
+2025-06-05 23:39:00,495 | INFO | AUC=0.9102 | 2.88 min | best={'clf__max_depth': None}
+2025-06-05 23:39:00,495 | INFO | 
+--> OHE_plain | Bagging
+2025-06-05 23:46:56,135 | INFO | AUC=0.9254 | 7.93 min | best={'clf__n_estimators': 300, 'clf__max_samples': 0.9}
+2025-06-05 23:46:56,135 | INFO | 
+--> OHE_plain | KNN
+2025-06-05 23:47:41,615 | INFO | AUC=0.8080 | 0.76 min | best={'clf__weights': 'distance', 'clf__n_neighbors': 20}
+2025-06-05 23:47:41,615 | INFO | 
+--> OHE_plain | XGBoost
+2025-06-05 23:48:02,733 | INFO | AUC=0.9257 | 0.35 min | best={'clf__n_estimators': 600, 'clf__max_depth': 4, 'clf__learning_rate': 0.1}
+2025-06-05 23:48:02,733 | INFO | 
+--> OHE_plain | LGB_gpu
+2025-06-05 23:49:08,044 | INFO | AUC=0.9268 | 1.09 min | best={'clf__num_leaves': 63, 'clf__n_estimators': 300, 'clf__learning_rate': 0.1}
+2025-06-05 23:49:08,044 | INFO | 
+--> OHE_plain | TorchMLP
+2025-06-05 23:49:50,049 | INFO | AUC=0.9023 | 0.70 min | best={'clf__lr': 0.0005, 'clf__hidden': 128}
+2025-06-05 23:49:50,049 | INFO | 
+--> OHE_cap | LogReg
+2025-06-05 23:52:23,373 | INFO | AUC=0.8070 | 2.56 min | best={'clf__C': 27.825594022071257}
+2025-06-05 23:52:23,388 | INFO | 
+--> OHE_cap | DecisionTree
+2025-06-05 23:52:29,864 | INFO | AUC=0.6874 | 0.11 min | best={'clf__max_depth': None}
+2025-06-05 23:52:29,864 | INFO | 
+--> OHE_cap | RandomForest
+2025-06-05 23:55:21,361 | INFO | AUC=0.9305 | 2.86 min | best={'clf__max_depth': None}
+2025-06-05 23:55:21,361 | INFO | 
+--> OHE_cap | GradientBoost
+2025-06-05 23:59:22,716 | INFO | AUC=0.9318 | 4.02 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-05 23:59:22,716 | INFO | 
+--> OHE_cap | AdaBoost
+2025-06-06 00:01:37,707 | INFO | AUC=0.9116 | 2.25 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-06 00:01:37,707 | INFO | 
+--> OHE_cap | ExtraTrees
+2025-06-06 00:04:29,588 | INFO | AUC=0.9162 | 2.86 min | best={'clf__max_depth': None}
+2025-06-06 00:04:29,588 | INFO | 
+--> OHE_cap | Bagging
+2025-06-06 00:12:18,018 | INFO | AUC=0.9249 | 7.81 min | best={'clf__n_estimators': 300, 'clf__max_samples': 0.9}
+2025-06-06 00:12:18,018 | INFO | 
+--> OHE_cap | KNN
+2025-06-06 00:13:02,443 | INFO | AUC=0.8072 | 0.74 min | best={'clf__weights': 'distance', 'clf__n_neighbors': 20}
+2025-06-06 00:13:02,443 | INFO | 
+--> OHE_cap | XGBoost
+2025-06-06 00:13:23,535 | INFO | AUC=0.9267 | 0.35 min | best={'clf__n_estimators': 600, 'clf__max_depth': 4, 'clf__learning_rate': 0.1}
+2025-06-06 00:13:23,535 | INFO | 
+--> OHE_cap | LGB_gpu
+2025-06-06 00:14:29,564 | INFO | AUC=0.9252 | 1.10 min | best={'clf__num_leaves': 63, 'clf__n_estimators': 300, 'clf__learning_rate': 0.1}
+2025-06-06 00:14:29,564 | INFO | 
+--> OHE_cap | TorchMLP
+2025-06-06 00:15:13,089 | INFO | AUC=0.8989 | 0.73 min | best={'clf__lr': 0.0005, 'clf__hidden': 128}
+2025-06-06 00:15:13,089 | INFO | 
+--> OHE_cap_Robust | LogReg
+2025-06-06 00:17:44,590 | INFO | AUC=0.9057 | 2.53 min | best={'clf__C': 100.0}
+2025-06-06 00:17:44,590 | INFO | 
+--> OHE_cap_Robust | DecisionTree
+2025-06-06 00:17:49,818 | INFO | AUC=0.6923 | 0.09 min | best={'clf__max_depth': None}
+2025-06-06 00:17:49,818 | INFO | 
+--> OHE_cap_Robust | RandomForest
+2025-06-06 00:20:41,565 | INFO | AUC=0.9296 | 2.86 min | best={'clf__max_depth': None}
+2025-06-06 00:20:41,565 | INFO | 
+--> OHE_cap_Robust | GradientBoost
+2025-06-06 00:24:44,729 | INFO | AUC=0.9315 | 4.05 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-06 00:24:44,729 | INFO | 
+--> OHE_cap_Robust | AdaBoost
+2025-06-06 00:26:59,354 | INFO | AUC=0.9116 | 2.24 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-06 00:26:59,354 | INFO | 
+--> OHE_cap_Robust | ExtraTrees
+2025-06-06 00:29:50,947 | INFO | AUC=0.9160 | 2.86 min | best={'clf__max_depth': None}
+2025-06-06 00:29:50,947 | INFO | 
+--> OHE_cap_Robust | Bagging
+2025-06-06 00:37:36,277 | INFO | AUC=0.9253 | 7.76 min | best={'clf__n_estimators': 300, 'clf__max_samples': 0.9}
+2025-06-06 00:37:36,277 | INFO | 
+--> OHE_cap_Robust | KNN
+2025-06-06 00:38:21,308 | INFO | AUC=0.8705 | 0.75 min | best={'clf__weights': 'distance', 'clf__n_neighbors': 20}
+2025-06-06 00:38:21,308 | INFO | 
+--> OHE_cap_Robust | XGBoost
+2025-06-06 00:38:42,644 | INFO | AUC=0.9260 | 0.36 min | best={'clf__n_estimators': 600, 'clf__max_depth': 4, 'clf__learning_rate': 0.1}
+2025-06-06 00:38:42,644 | INFO | 
+--> OHE_cap_Robust | LGB_gpu
+2025-06-06 00:39:48,659 | INFO | AUC=0.9275 | 1.10 min | best={'clf__num_leaves': 63, 'clf__n_estimators': 300, 'clf__learning_rate': 0.1}
+2025-06-06 00:39:48,659 | INFO | 
+--> OHE_cap_Robust | TorchMLP
+2025-06-06 00:40:33,705 | INFO | AUC=0.9189 | 0.75 min | best={'clf__lr': 0.0005, 'clf__hidden': 128}
+2025-06-06 00:40:33,705 | INFO | 
+--> OHE_cap_Std | LogReg
+2025-06-06 00:40:50,677 | INFO | AUC=0.9082 | 0.28 min | best={'clf__C': 27.825594022071257}
+2025-06-06 00:40:50,677 | INFO | 
+--> OHE_cap_Std | DecisionTree
+2025-06-06 00:40:55,968 | INFO | AUC=0.6925 | 0.09 min | best={'clf__max_depth': None}
+2025-06-06 00:40:55,968 | INFO | 
+--> OHE_cap_Std | RandomForest
+2025-06-06 00:43:47,135 | INFO | AUC=0.9296 | 2.85 min | best={'clf__max_depth': None}
+2025-06-06 00:43:47,135 | INFO | 
+--> OHE_cap_Std | GradientBoost
+2025-06-06 00:47:48,777 | INFO | AUC=0.9315 | 4.03 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-06 00:47:48,777 | INFO | 
+--> OHE_cap_Std | AdaBoost
+2025-06-06 00:50:02,675 | INFO | AUC=0.9116 | 2.23 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-06 00:50:02,675 | INFO | 
+--> OHE_cap_Std | ExtraTrees
+2025-06-06 00:52:53,848 | INFO | AUC=0.9160 | 2.85 min | best={'clf__max_depth': None}
+2025-06-06 00:52:53,848 | INFO | 
+--> OHE_cap_Std | Bagging
+2025-06-06 01:00:37,141 | INFO | AUC=0.9254 | 7.72 min | best={'clf__n_estimators': 300, 'clf__max_samples': 0.9}
+2025-06-06 01:00:37,141 | INFO | 
+--> OHE_cap_Std | KNN
+2025-06-06 01:01:22,491 | INFO | AUC=0.8781 | 0.76 min | best={'clf__weights': 'distance', 'clf__n_neighbors': 20}
+2025-06-06 01:01:22,491 | INFO | 
+--> OHE_cap_Std | XGBoost
+2025-06-06 01:01:43,649 | INFO | AUC=0.9260 | 0.35 min | best={'clf__n_estimators': 600, 'clf__max_depth': 4, 'clf__learning_rate': 0.1}
+2025-06-06 01:01:43,649 | INFO | 
+--> OHE_cap_Std | LGB_gpu
+2025-06-06 01:02:49,163 | INFO | AUC=0.9264 | 1.09 min | best={'clf__num_leaves': 63, 'clf__n_estimators': 300, 'clf__learning_rate': 0.1}
+2025-06-06 01:02:49,163 | INFO | 
+--> OHE_cap_Std | TorchMLP
+2025-06-06 01:03:33,732 | INFO | AUC=0.9238 | 0.74 min | best={'clf__lr': 0.0005, 'clf__hidden': 128}
+2025-06-06 01:03:33,732 | INFO | 
+--> TargetEnc_cap_Robust | LogReg
+2025-06-06 01:04:47,178 | INFO | AUC=0.8863 | 1.22 min | best={'clf__C': 27.825594022071257}
+2025-06-06 01:04:47,178 | INFO | 
+--> TargetEnc_cap_Robust | DecisionTree
+2025-06-06 01:04:52,865 | INFO | AUC=0.7204 | 0.09 min | best={'clf__max_depth': 20}
+2025-06-06 01:04:52,865 | INFO | 
+--> TargetEnc_cap_Robust | RandomForest
+2025-06-06 01:07:56,028 | INFO | AUC=0.9309 | 3.05 min | best={'clf__max_depth': None}
+2025-06-06 01:07:56,028 | INFO | 
+--> TargetEnc_cap_Robust | GradientBoost
+2025-06-06 01:10:09,521 | INFO | AUC=0.9288 | 2.22 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-06 01:10:09,521 | INFO | 
+--> TargetEnc_cap_Robust | AdaBoost
+2025-06-06 01:11:22,122 | INFO | AUC=0.9110 | 1.21 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-06 01:11:22,122 | INFO | 
+--> TargetEnc_cap_Robust | ExtraTrees
+2025-06-06 01:13:17,513 | INFO | AUC=0.9257 | 1.92 min | best={'clf__max_depth': None}
+2025-06-06 01:13:17,513 | INFO | 
+--> TargetEnc_cap_Robust | Bagging
+2025-06-06 01:18:21,340 | INFO | AUC=0.9238 | 5.06 min | best={'clf__n_estimators': 300, 'clf__max_samples': 0.9}
+2025-06-06 01:18:21,340 | INFO | 
+--> TargetEnc_cap_Robust | KNN
+2025-06-06 01:18:53,821 | INFO | AUC=0.8614 | 0.54 min | best={'clf__weights': 'distance', 'clf__n_neighbors': 20}
+2025-06-06 01:18:53,821 | INFO | 
+--> TargetEnc_cap_Robust | XGBoost
+2025-06-06 01:19:14,403 | INFO | AUC=0.9230 | 0.34 min | best={'clf__n_estimators': 600, 'clf__max_depth': 4, 'clf__learning_rate': 0.1}
+2025-06-06 01:19:14,403 | INFO | 
+--> TargetEnc_cap_Robust | LGB_gpu
+2025-06-06 01:20:17,861 | INFO | AUC=0.9284 | 1.06 min | best={'clf__num_leaves': 63, 'clf__n_estimators': 300, 'clf__learning_rate': 0.1}
+2025-06-06 01:20:17,861 | INFO | 
+--> TargetEnc_cap_Robust | TorchMLP
+2025-06-06 01:21:01,634 | INFO | AUC=0.8997 | 0.73 min | best={'clf__lr': 0.0005, 'clf__hidden': 128}
+2025-06-06 01:21:01,634 | INFO | 
+--> LE_plain | LogReg
+2025-06-06 01:21:50,008 | INFO | AUC=0.8049 | 0.81 min | best={'clf__C': 0.5994842503189409}
+2025-06-06 01:21:50,009 | INFO | 
+--> LE_plain | DecisionTree
+2025-06-06 01:21:53,293 | INFO | AUC=0.6809 | 0.05 min | best={'clf__max_depth': None}
+2025-06-06 01:21:53,293 | INFO | 
+--> LE_plain | RandomForest
+2025-06-06 01:24:58,935 | INFO | AUC=0.9275 | 3.09 min | best={'clf__max_depth': None}
+2025-06-06 01:24:58,935 | INFO | 
+--> LE_plain | GradientBoost
+2025-06-06 01:27:28,992 | INFO | AUC=0.9314 | 2.50 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-06 01:27:29,008 | INFO | 
+--> LE_plain | AdaBoost
+2025-06-06 01:28:43,694 | INFO | AUC=0.9053 | 1.24 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-06 01:28:43,694 | INFO | 
+--> LE_plain | ExtraTrees
+2025-06-06 01:30:38,844 | INFO | AUC=0.9231 | 1.92 min | best={'clf__max_depth': None}
+2025-06-06 01:30:38,844 | INFO | 
+--> LE_plain | Bagging
+2025-06-06 01:35:41,227 | INFO | AUC=0.9224 | 5.04 min | best={'clf__n_estimators': 300, 'clf__max_samples': 0.9}
+2025-06-06 01:35:41,228 | INFO | 
+--> LE_plain | KNN
+2025-06-06 01:36:11,888 | INFO | AUC=0.8067 | 0.51 min | best={'clf__weights': 'distance', 'clf__n_neighbors': 20}
+2025-06-06 01:36:11,888 | INFO | 
+--> LE_plain | XGBoost
+2025-06-06 01:36:31,122 | INFO | AUC=0.9254 | 0.32 min | best={'clf__n_estimators': 600, 'clf__max_depth': 4, 'clf__learning_rate': 0.1}
+2025-06-06 01:36:31,122 | INFO | 
+--> LE_plain | LGB_gpu
+2025-06-06 01:37:35,789 | INFO | AUC=0.9254 | 1.08 min | best={'clf__num_leaves': 63, 'clf__n_estimators': 300, 'clf__learning_rate': 0.1}
+2025-06-06 01:37:35,789 | INFO | 
+--> LE_plain | TorchMLP
+2025-06-06 01:38:18,414 | INFO | AUC=0.8707 | 0.71 min | best={'clf__lr': 0.0005, 'clf__hidden': 64}
+2025-06-06 01:38:18,415 | INFO | 
+--> LE_cap | LogReg
+2025-06-06 01:39:27,441 | INFO | AUC=0.8105 | 1.15 min | best={'clf__C': 0.046415888336127795}
+2025-06-06 01:39:27,441 | INFO | 
+--> LE_cap | DecisionTree
+2025-06-06 01:39:31,049 | INFO | AUC=0.7150 | 0.06 min | best={'clf__max_depth': 20}
+2025-06-06 01:39:31,049 | INFO | 
+--> LE_cap | RandomForest
+2025-06-06 01:42:34,303 | INFO | AUC=0.9273 | 3.05 min | best={'clf__max_depth': None}
+2025-06-06 01:42:34,303 | INFO | 
+--> LE_cap | GradientBoost
+2025-06-06 01:45:03,693 | INFO | AUC=0.9306 | 2.49 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-06 01:45:03,693 | INFO | 
+--> LE_cap | AdaBoost
+2025-06-06 01:46:21,446 | INFO | AUC=0.9053 | 1.30 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-06 01:46:21,446 | INFO | 
+--> LE_cap | ExtraTrees
+2025-06-06 01:48:16,971 | INFO | AUC=0.9243 | 1.93 min | best={'clf__max_depth': None}
+2025-06-06 01:48:16,971 | INFO | 
+--> LE_cap | Bagging
+2025-06-06 01:53:15,048 | INFO | AUC=0.9219 | 4.97 min | best={'clf__n_estimators': 300, 'clf__max_samples': 0.9}
+2025-06-06 01:53:15,050 | INFO | 
+--> LE_cap | KNN
+2025-06-06 01:53:46,132 | INFO | AUC=0.8060 | 0.52 min | best={'clf__weights': 'distance', 'clf__n_neighbors': 20}
+2025-06-06 01:53:46,132 | INFO | 
+--> LE_cap | XGBoost
+2025-06-06 01:54:05,655 | INFO | AUC=0.9248 | 0.33 min | best={'clf__n_estimators': 600, 'clf__max_depth': 4, 'clf__learning_rate': 0.1}
+2025-06-06 01:54:05,655 | INFO | 
+--> LE_cap | LGB_gpu
+2025-06-06 01:55:10,113 | INFO | AUC=0.9268 | 1.07 min | best={'clf__num_leaves': 63, 'clf__n_estimators': 300, 'clf__learning_rate': 0.1}
+2025-06-06 01:55:10,114 | INFO | 
+--> LE_cap | TorchMLP
+2025-06-06 01:55:52,351 | INFO | AUC=0.8016 | 0.70 min | best={'clf__lr': 0.0005, 'clf__hidden': 64}
+2025-06-06 01:55:52,351 | INFO | 
+--> LE_cap_Robust | LogReg
+2025-06-06 01:57:00,335 | INFO | AUC=0.8768 | 1.13 min | best={'clf__C': 0.01291549665014884}
+2025-06-06 01:57:00,335 | INFO | 
+--> LE_cap_Robust | DecisionTree
+2025-06-06 01:57:04,170 | INFO | AUC=0.6800 | 0.06 min | best={'clf__max_depth': None}
+2025-06-06 01:57:04,170 | INFO | 
+--> LE_cap_Robust | RandomForest
+2025-06-06 02:00:06,592 | INFO | AUC=0.9272 | 3.04 min | best={'clf__max_depth': None}
+2025-06-06 02:00:06,592 | INFO | 
+--> LE_cap_Robust | GradientBoost
+2025-06-06 02:02:34,307 | INFO | AUC=0.9308 | 2.46 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-06 02:02:34,307 | INFO | 
+--> LE_cap_Robust | AdaBoost
+2025-06-06 02:03:52,307 | INFO | AUC=0.9053 | 1.30 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-06 02:03:52,307 | INFO | 
+--> LE_cap_Robust | ExtraTrees
+2025-06-06 02:05:48,436 | INFO | AUC=0.9242 | 1.94 min | best={'clf__max_depth': None}
+2025-06-06 02:05:48,436 | INFO | 
+--> LE_cap_Robust | Bagging
+2025-06-06 02:10:44,340 | INFO | AUC=0.9227 | 4.93 min | best={'clf__n_estimators': 300, 'clf__max_samples': 0.9}
+2025-06-06 02:10:44,340 | INFO | 
+--> LE_cap_Robust | KNN
+2025-06-06 02:11:15,175 | INFO | AUC=0.8682 | 0.51 min | best={'clf__weights': 'distance', 'clf__n_neighbors': 20}
+2025-06-06 02:11:15,175 | INFO | 
+--> LE_cap_Robust | XGBoost
+2025-06-06 02:11:34,541 | INFO | AUC=0.9247 | 0.32 min | best={'clf__n_estimators': 600, 'clf__max_depth': 4, 'clf__learning_rate': 0.1}
+2025-06-06 02:11:34,541 | INFO | 
+--> LE_cap_Robust | LGB_gpu
+2025-06-06 02:12:38,977 | INFO | AUC=0.9261 | 1.07 min | best={'clf__num_leaves': 63, 'clf__n_estimators': 300, 'clf__learning_rate': 0.1}
+2025-06-06 02:12:38,977 | INFO | 
+--> LE_cap_Robust | TorchMLP
+2025-06-06 02:13:20,711 | INFO | AUC=0.8952 | 0.70 min | best={'clf__lr': 0.0005, 'clf__hidden': 128}
+2025-06-06 02:13:20,711 | INFO | 
+--> LE_cap_Std | LogReg
+2025-06-06 02:13:28,327 | INFO | AUC=0.8768 | 0.13 min | best={'clf__C': 0.01291549665014884}
+2025-06-06 02:13:28,327 | INFO | 
+--> LE_cap_Std | DecisionTree
+2025-06-06 02:13:31,915 | INFO | AUC=0.6798 | 0.06 min | best={'clf__max_depth': None}
+2025-06-06 02:13:31,915 | INFO | 
+--> LE_cap_Std | RandomForest
+2025-06-06 02:16:34,228 | INFO | AUC=0.9270 | 3.04 min | best={'clf__max_depth': None}
+2025-06-06 02:16:34,228 | INFO | 
+--> LE_cap_Std | GradientBoost
+2025-06-06 02:19:01,895 | INFO | AUC=0.9307 | 2.46 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-06 02:19:01,895 | INFO | 
+--> LE_cap_Std | AdaBoost
+2025-06-06 02:20:19,886 | INFO | AUC=0.9053 | 1.30 min | best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-06 02:20:19,886 | INFO | 
+--> LE_cap_Std | ExtraTrees
+2025-06-06 02:22:16,321 | INFO | AUC=0.9241 | 1.94 min | best={'clf__max_depth': None}
+2025-06-06 02:22:16,322 | INFO | 
+--> LE_cap_Std | Bagging
+2025-06-06 02:27:12,514 | INFO | AUC=0.9227 | 4.94 min | best={'clf__n_estimators': 300, 'clf__max_samples': 0.9}
+2025-06-06 02:27:12,529 | INFO | 
+--> LE_cap_Std | KNN
+2025-06-06 02:27:43,128 | INFO | AUC=0.8771 | 0.51 min | best={'clf__weights': 'distance', 'clf__n_neighbors': 20}
+2025-06-06 02:27:43,128 | INFO | 
+--> LE_cap_Std | XGBoost
+2025-06-06 02:28:02,663 | INFO | AUC=0.9247 | 0.33 min | best={'clf__n_estimators': 600, 'clf__max_depth': 4, 'clf__learning_rate': 0.1}
+2025-06-06 02:28:02,663 | INFO | 
+--> LE_cap_Std | LGB_gpu
+2025-06-06 02:29:06,267 | INFO | AUC=0.9242 | 1.06 min | best={'clf__num_leaves': 63, 'clf__n_estimators': 300, 'clf__learning_rate': 0.1}
+2025-06-06 02:29:06,267 | INFO | 
+--> LE_cap_Std | TorchMLP
+2025-06-06 02:29:47,893 | INFO | AUC=0.8994 | 0.69 min | best={'clf__lr': 0.0005, 'clf__hidden': 128}
+2025-06-06 02:29:47,893 | INFO | 
+Total wall time: 3.09 h
+2025-06-06 04:50:17,610 | INFO | OOF predictions saved to oof_predictions.csv (99 model columns)

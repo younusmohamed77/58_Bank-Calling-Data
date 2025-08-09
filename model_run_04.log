@@ -1,0 +1,26 @@
+2025-06-03 04:12:24,161 | INFO | Train (36168, 16)  |  Test (9043, 16)
+2025-06-03 04:12:24,275 | INFO | --> OHE_plain | LogReg
+2025-06-03 04:16:44,082 | INFO |   finished 4.33 min | AUC=0.80327
+2025-06-03 04:16:44,082 | INFO | --> OHE_plain | DecisionTree
+2025-06-03 04:16:48,467 | INFO |   finished 0.07 min | AUC=0.87413
+2025-06-03 04:16:48,467 | INFO | --> OHE_plain | RandomForest
+2025-06-03 04:20:56,924 | INFO |   finished 4.14 min | AUC=0.93113
+2025-06-03 04:20:56,924 | INFO | --> OHE_plain | GradientBoost
+2025-06-03 04:24:13,825 | INFO |   finished 3.28 min | AUC=0.93257
+2025-06-03 04:24:13,825 | INFO | --> OHE_plain | AdaBoost
+2025-06-03 04:27:04,752 | INFO |   finished 2.85 min | AUC=0.90886
+2025-06-03 04:27:04,752 | INFO | --> OHE_plain | ExtraTrees
+2025-06-03 04:31:47,924 | INFO |   finished 4.72 min | AUC=0.91045
+2025-06-03 04:31:47,924 | INFO | --> OHE_plain | Bagging
+2025-06-03 04:43:13,925 | INFO |   finished 11.43 min | AUC=0.92938
+2025-06-03 04:43:13,925 | INFO | --> OHE_plain | KNN
+2025-06-03 04:43:44,170 | INFO |   finished 0.50 min | AUC=0.82665
+2025-06-03 04:43:44,170 | INFO | --> OHE_plain | XGBoost
+2025-06-03 04:44:07,254 | INFO |   finished 0.38 min | AUC=0.93143
+2025-06-03 04:44:07,254 | INFO | --> OHE_plain | LGB_gpu
+2025-06-03 04:45:06,399 | INFO |   finished 0.99 min | AUC=0.93444
+2025-06-03 04:45:06,399 | INFO | --> OHE_plain | Cat_gpu
+2025-06-03 06:52:25,647 | INFO |   finished 127.32 min | AUC=0.93564
+2025-06-03 06:52:25,655 | INFO | --> OHE_plain | TorchMLP
+2025-06-03 06:53:26,676 | INFO |   finished 1.02 min | AUC=0.88341
+2025-06-03 06:53:26,676 | INFO | --> OHE_plain | TF_MLP

@@ -1,0 +1,37 @@
+2025-06-05 08:15:33,185 | INFO | Train (36168, 16)  |  Test (9043, 16)
+2025-06-05 08:15:33,274 | INFO | 
+--> OHE_plain | LogReg
+2025-06-05 08:17:27,021 | INFO | AUC=0.8054  |  1.9 min  |  best={'clf__C': 2.1544346900318843}
+2025-06-05 08:17:27,021 | INFO | 
+--> OHE_plain | DecisionTree
+2025-06-05 08:17:30,569 | INFO | AUC=0.8741  |  0.1 min  |  best={'clf__max_depth': 5}
+2025-06-05 08:17:30,570 | INFO | 
+--> OHE_plain | RandomForest
+2025-06-05 08:19:40,272 | INFO | AUC=0.9304  |  2.2 min  |  best={'clf__max_depth': None}
+2025-06-05 08:19:40,272 | INFO | 
+--> OHE_plain | GradientBoost
+2025-06-05 08:22:46,838 | INFO | AUC=0.9326  |  3.1 min  |  best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-05 08:22:46,838 | INFO | 
+--> OHE_plain | AdaBoost
+2025-06-05 08:24:31,198 | INFO | AUC=0.9119  |  1.7 min  |  best={'clf__n_estimators': 400, 'clf__learning_rate': 0.1}
+2025-06-05 08:24:31,198 | INFO | 
+--> OHE_plain | ExtraTrees
+2025-06-05 08:26:43,986 | INFO | AUC=0.9100  |  2.2 min  |  best={'clf__max_depth': None}
+2025-06-05 08:26:43,986 | INFO | 
+--> OHE_plain | Bagging
+2025-06-05 08:32:33,279 | INFO | AUC=0.9288  |  5.8 min  |  best={'clf__n_estimators': 300, 'clf__max_samples': 0.6}
+2025-06-05 08:32:33,279 | INFO | 
+--> OHE_plain | KNN
+2025-06-05 08:32:59,305 | INFO | AUC=0.8228  |  0.4 min  |  best={'clf__weights': 'uniform', 'clf__n_neighbors': 25}
+2025-06-05 08:32:59,305 | INFO | 
+--> OHE_plain | XGBoost
+2025-06-05 08:33:20,782 | INFO | AUC=0.9317  |  0.4 min  |  best={'clf__n_estimators': 600, 'clf__max_depth': 4, 'clf__learning_rate': 0.05}
+2025-06-05 08:33:20,782 | INFO | 
+--> OHE_plain | LGB_gpu
+2025-06-05 08:34:25,406 | INFO | AUC=0.9313  |  1.1 min  |  best={'clf__num_leaves': 63, 'clf__n_estimators': 300, 'clf__learning_rate': 0.05}
+2025-06-05 08:34:25,406 | INFO | 
+--> OHE_plain | Cat_gpu
+2025-06-05 13:19:29,249 | INFO | AUC=0.9356  |  285.1 min  |  best={'clf__learning_rate': 0.1, 'clf__iterations': 300, 'clf__depth': 6}
+2025-06-05 13:19:29,265 | INFO | 
+--> OHE_plain | TF_MLP
+2025-06-05 13:28:04,646 | INFO | OOF predictions saved to oof_predictions.csv (11 model columns)
